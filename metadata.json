@@ -1,0 +1,6 @@
+{
+  "name": "Next Tech - Laptops & Tech Store Pakistan",
+  "description": "Laptops, Chromebooks, and tech accessories in Pakistan with wholesale-based pricing, WhatsApp ordering, and fast nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

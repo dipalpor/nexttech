@@ -1,0 +1,22 @@
+{
+  "name": "Next Tech – Laptops & Tech Store Pakistan",
+  "short_name": "Next Tech",
+  "description": "Grade A+ corporate laptops, student Chromebooks, and genuine tech accessories in Karachi and across Pakistan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "/assets/nexttech_logo_perfect.png",
+      "sizes": "1668x505",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

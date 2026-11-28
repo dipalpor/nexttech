@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 14 495 92" fill="none" class="w-full h-full">
+  <defs>
+    <!-- Sky Blue to Cyan Gradient for WordPress / WooCommerce Tech style -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+
+    <!-- Vibrant Orange Gradient for Chevrons & Accents -->
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="60%" stop-color="#F97316" />
+      <stop offset="100%" stop-color="#FB923C" />
+    </linearGradient>
+
+    <!-- 3D Silver Metallic Gradient for N Ribbon Front -->
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+
+    <!-- Bevel & Shadow Gradient -->
+    <linearGradient id="shadowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+
+    <filter id="dropGlow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <g transform="translate(10, 10)">
+    <!-- Brandmark: Speed Lines (Left) -->
+    <path d="M 12 36 L 46 36" stroke="url(#orangeGrad)" stroke-width="5" stroke-linecap="round" opacity="0.8" />
+    <path d="M 4 52 L 40 52" stroke="url(#orangeGrad)" stroke-width="5" stroke-linecap="round" />
+    <path d="M 16 68 L 36 68" stroke="url(#orangeGrad)" stroke-width="5" stroke-linecap="round" opacity="0.9" />
+
+    <!-- 3D Ribbon "N" - Folded Front Stem -->
+    <path d="M 36 84 L 62 18 C 65 10, 75 10, 80 18 L 102 56 L 90 84 Z" fill="url(#silverGrad)" filter="url(#dropGlow)" />
+    <!-- 3D Ribbon "N" - Back Shadow Fold -->
+    <path d="M 80 18 C 86 12, 98 14, 104 24 L 118 48 L 102 56 Z" fill="url(#shadowGrad)" />
+    <!-- 3D Ribbon "N" - Bottom Curve to Right -->
+    <path d="M 90 84 C 95 90, 106 90, 112 82 L 126 58 L 118 48 Z" fill="url(#silverGrad)" />
+
+    <!-- Chevron 1 (Orange) -->
+    <path d="M 124 16 L 150 50 L 124 84 L 138 84 L 164 50 L 138 16 Z" fill="url(#orangeGrad)" filter="url(#dropGlow)" />
+    <!-- Chevron 2 (Orange) -->
+    <path d="M 148 16 L 174 50 L 148 84 L 162 84 L 188 50 L 162 16 Z" fill="url(#orangeGrad)" filter="url(#dropGlow)" />
+
+    <!-- Brand Typography: WordPress / WooCommerce Tech Clean Style -->
+    <text x="206" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="44" letter-spacing="1.5">
+      <tspan fill="#0284C7">NEXT</tspan>
+      <tspan dx="10" fill="#F97316">TECH</tspan>
+    </text>
+
+    <!-- Verified Tech Store Badge & Slogan -->
+    <g transform="translate(208, 68)">
+      <rect x="0" y="3" width="7" height="7" rx="2" fill="#0EA5E9" />
+      <text x="14" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="10.5" fill="#475569" letter-spacing="1.8">
+        QUALITY NEVER COMPROMISE • PAKISTAN
+      </text>
+    </g>
+  </g>
+</svg>

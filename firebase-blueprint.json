@@ -1,0 +1,103 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Tech hardware product (laptop, chromebook, or accessory)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Unique product ID" },
+        "name": { "type": "string", "description": "Product display name" },
+        "brand": { "type": "string", "description": "Brand name e.g. Dell, HP, Lenovo" },
+        "model": { "type": "string", "description": "Model identifier" },
+        "category": { "type": "string", "description": "Category: Laptops, Chromebooks, Tech Accessories" },
+        "wholesalePrice": { "type": "number", "description": "Wholesale base cost in PKR" },
+        "stock": { "type": "number", "description": "Available stock quantity" },
+        "specs": { "type": "string", "description": "Technical specifications" },
+        "images": { "type": "array", "description": "List of product image URLs (up to 5)" },
+        "imageUrl": { "type": "string", "description": "Main product image" },
+        "onSale": { "type": "boolean", "description": "Whether the product is on sale with red tag" },
+        "status": { "type": "string", "description": "active or hidden" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" }
+      },
+      "required": ["name", "brand", "model", "category", "wholesalePrice", "stock", "status"]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Global store configuration and delivery fees",
+      "type": "object",
+      "properties": {
+        "markup": { "type": "number", "description": "Profit markup added to wholesale in PKR" },
+        "deliveryChargeKarachi": { "type": "number", "description": "Delivery fee for Karachi" },
+        "deliveryChargeOther": { "type": "number", "description": "Delivery fee for other cities" },
+        "whatsappNumber": { "type": "string", "description": "WhatsApp number for orders" },
+        "storeEmail": { "type": "string", "description": "Support email address" },
+        "storeAddress": { "type": "string", "description": "Store physical address" },
+        "workingHours": { "type": "string", "description": "Store operational hours" },
+        "easypaisaNumber": { "type": "string", "description": "Easypaisa payment account number" },
+        "easypaisaTitle": { "type": "string", "description": "Easypaisa account holder name" },
+        "facebookUrl": { "type": "string", "description": "Store Facebook page URL" },
+        "instagramUrl": { "type": "string", "description": "Store Instagram profile URL" },
+        "youtubeUrl": { "type": "string", "description": "Store YouTube channel URL" },
+        "tiktokUrl": { "type": "string", "description": "Store TikTok profile URL" },
+        "linkedinUrl": { "type": "string", "description": "Store LinkedIn page URL" },
+        "customLogo": { "type": "string", "description": "Custom logo data URL or path" }
+      }
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Customer star rating and feedback",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Review ID" },
+        "productId": { "type": "string", "description": "Associated product ID or global" },
+        "productName": { "type": "string", "description": "Product name" },
+        "customerName": { "type": "string", "description": "Customer name" },
+        "city": { "type": "string", "description": "Customer city" },
+        "rating": { "type": "number", "description": "Star rating 1 to 5" },
+        "comment": { "type": "string", "description": "Customer review comment" },
+        "date": { "type": "string", "description": "Review date" },
+        "verified": { "type": "boolean", "description": "Verified customer flag" }
+      },
+      "required": ["customerName", "rating", "comment"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer purchase order",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Order ID" },
+        "orderNumber": { "type": "string", "description": "Human-readable order tracking number" },
+        "customerName": { "type": "string", "description": "Buyer full name" },
+        "customerPhone": { "type": "string", "description": "Buyer contact phone number" },
+        "customerCity": { "type": "string", "description": "Delivery city" },
+        "customerAddress": { "type": "string", "description": "Shipping address" },
+        "items": { "type": "array", "description": "List of ordered items" },
+        "subtotal": { "type": "number", "description": "Items subtotal PKR" },
+        "deliveryFee": { "type": "number", "description": "Advance delivery fee PKR" },
+        "total": { "type": "number", "description": "Total order amount PKR" },
+        "paymentMethod": { "type": "string", "description": "easypaisa or cod" },
+        "status": { "type": "string", "description": "pending, confirmed, shipped, delivered, cancelled" },
+        "createdAt": { "type": "string", "description": "Creation timestamp" }
+      },
+      "required": ["orderNumber", "customerName", "customerPhone", "customerCity", "customerAddress", "total"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Live tech inventory products catalog"
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/StoreSettings" },
+      "description": "Store configuration document"
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Customer ratings and testimonials"
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders placed via website checkout"
+    }
+  }
+}
